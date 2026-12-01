@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.17](https://github.com/yo61/unifi-mcp/compare/v0.2.16...v0.2.17) (2026-12-01)
+
+
+### Dependencies
+
+* bump cross-spawn from 7.0.6 to 7.1.2 ([#149](https://github.com/yo61/unifi-mcp/issues/149)) ([0dba72c](https://github.com/yo61/unifi-mcp/commit/0dba72c95f031f7c3e311e992b9d606412e302fb))
+
 ## [0.2.16](https://github.com/yo61/unifi-mcp/compare/v0.2.15...v0.2.16) (2026-11-13)
 
 
