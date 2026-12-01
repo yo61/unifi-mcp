@@ -51,9 +51,9 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.32.2",
-    "@readme/openapi-parser": "10.0.0",
+    "@readme/openapi-parser": "11.0.0",
     "pino": "10.4.0",
-    "undici": "8.12.4",
+    "undici": "8.13.1",
     "zod": "4.6.7"
   },
   "devDependencies": {
