@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.18](https://github.com/yo61/unifi-mcp/compare/v0.2.17...v0.2.18) (2026-12-02)
+
+
+### Dependencies
+
+* bump the npm-production group across 1 directory with 2 updates ([#147](https://github.com/yo61/unifi-mcp/issues/147)) ([194ba5d](https://github.com/yo61/unifi-mcp/commit/194ba5d3325d6e283f20efa4db2f17c183098fcc))
+
 ## [0.2.17](https://github.com/yo61/unifi-mcp/compare/v0.2.16...v0.2.17) (2026-12-01)
 
 
