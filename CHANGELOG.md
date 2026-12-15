@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.20](https://github.com/yo61/unifi-mcp/compare/v0.2.19...v0.2.20) (2026-12-14)
+
+
+### Dependencies
+
+* Bump undici from 8.14.0 to 8.14.1 in the npm-production group ([#158](https://github.com/yo61/unifi-mcp/issues/158)) ([f1595bd](https://github.com/yo61/unifi-mcp/commit/f1595bd122441da315d43a609e10065348e25c23))
+
 ## [0.2.19](https://github.com/yo61/unifi-mcp/compare/v0.2.18...v0.2.19) (2026-12-06)
 
 
