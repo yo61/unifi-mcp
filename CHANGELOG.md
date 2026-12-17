@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.21](https://github.com/yo61/unifi-mcp/compare/v0.2.20...v0.2.21) (2026-12-17)
+
+
+### Dependencies
+
+* Bump vite from 8.3.4 to 8.4.4 ([#162](https://github.com/yo61/unifi-mcp/issues/162)) ([e57b3ad](https://github.com/yo61/unifi-mcp/commit/e57b3ad178e1f7c7de2ea29c4e96995e91665b35))
+
 ## [0.2.20](https://github.com/yo61/unifi-mcp/compare/v0.2.19...v0.2.20) (2026-12-14)
 
 
