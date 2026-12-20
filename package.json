@@ -57,10 +57,10 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@types/node": "26.6.11",
-    "oxfmt": "0.81.0",
-    "oxlint": "1.96.0",
-    "tsx": "4.23.15",
+    "@types/node": "26.6.12",
+    "oxfmt": "0.82.0",
+    "oxlint": "1.97.0",
+    "tsx": "4.23.16",
     "typescript": "6.0.3",
     "vitest": "5.1.2",
     "yaml": "2.9.1"
