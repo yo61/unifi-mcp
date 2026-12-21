@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.22](https://github.com/yo61/unifi-mcp/compare/v0.2.21...v0.2.22) (2026-12-21)
+
+
+### Dependencies
+
+* Bump @readme/openapi-parser from 11.0.0 to 12.0.0 in the npm-production group across 1 directory ([#165](https://github.com/yo61/unifi-mcp/issues/165)) ([707ab29](https://github.com/yo61/unifi-mcp/commit/707ab2904e12d8b9f90274c045e6926cca13beee))
+
 ## [0.2.21](https://github.com/yo61/unifi-mcp/compare/v0.2.20...v0.2.21) (2026-12-17)
 
 
