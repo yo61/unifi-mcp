@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.2.23](https://github.com/yo61/unifi-mcp/compare/v0.2.22...v0.2.23) (2026-12-29)
+
+
+### Bug Fixes
+
+* **deps:** move pnpm to 12.30.1 and hono's floor to ^4.13.26 ([#173](https://github.com/yo61/unifi-mcp/issues/173)) ([ac099ce](https://github.com/yo61/unifi-mcp/commit/ac099ce360f7702d3bd0fd308f2131fcba603697))
+
+
+### Dependencies
+
+* Bump the npm-production group across 1 directory with 2 updates ([#170](https://github.com/yo61/unifi-mcp/issues/170)) ([855b4c7](https://github.com/yo61/unifi-mcp/commit/855b4c7eeed8d360fe3d7cdeaf4c8fbbe9bb1191))
+
 ## [0.2.22](https://github.com/yo61/unifi-mcp/compare/v0.2.21...v0.2.22) (2026-12-21)
 
 
