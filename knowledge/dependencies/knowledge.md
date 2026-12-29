@@ -19,6 +19,11 @@
   whole range, moving 2.1.0 to 2.1.5 on a plain `pnpm install`.
 - Grouped Dependabot bumps re-resolve transitives freely: `fast-uri` was raised
   to 3.1.7 by lockfile edit and dropped back to 3.1.6 the next day (PR #71).
+- pnpm 12 locks the `packageManager` version as a dependency of the root
+  importer (`packageManagerDependencies`), so the scanners report advisories
+  against pnpm itself. Dependabot opens no PR for `packageManager`: bump it by
+  hand, then `pnpm install`. GHSA-jg5c-8mvg-5wph (critical, pnpm < 12.10.0) failed
+  both scanners on main and every PR on 2026-12-28 until 12.3.4 became 12.30.1.
 
 ## Scanners
 
