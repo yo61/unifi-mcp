@@ -25,6 +25,14 @@
   hand, then `pnpm install`. GHSA-jg5c-8mvg-5wph (critical, pnpm < 12.10.0) failed
   both scanners on main and every PR on 2026-12-28 until 12.3.4 became 12.30.1.
 
+## Direct dependency surface
+
+- `@readme/openapi-parser` is used only for `dereference` (`src/spec/factory.ts`).
+  `validate` is never called, so the stricter server URL validation added in 10.0.0
+  does not reach this repo. Checked on 9.1.0, 10.0.0, 11.0.0 and 12.0.2:
+  `dereference` output for the bundled spec is byte-identical, and a server URL of
+  `not a url`, which `validate` rejects from 10.0.0, still passes.
+
 ## Scanners
 
 - osv-scanner and grype report the same advisory under different rule ids: a CVE
