@@ -188,6 +188,7 @@ when it falls back to the bundled spec.
 
 ```sh
 pnpm install
+mise install          # arbitre, which lints the workflow files on commit
 task hooks-install    # install the git hooks (once per clone, and after they change)
 pnpm dev              # run from source with stdio transport
 pnpm test             # unit + component tests
